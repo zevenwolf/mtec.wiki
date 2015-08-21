@@ -1,1 +1,1 @@
-Welcome to the mtec wiki!
+This is the repository for all of Professor Rodriguez's mtec classes.
