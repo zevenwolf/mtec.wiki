@@ -1,1 +1,1 @@
-This is the repository for all of Professor Rodriguez's mtec classes.
+This is the repository for Tangible Media and Skills Lab and Ins and Outs of Physical Computing classes.
