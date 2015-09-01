@@ -24,5 +24,9 @@ Once you have created your repository on the github website, Open github for Win
 
 ### Committing and Uploading files
 
+To add files to github, you need to add them to the folder you cloned on to your computer. Once you have added them you need to first commit the files.
+
+
+
 
 
