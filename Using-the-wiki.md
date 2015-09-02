@@ -6,3 +6,5 @@ In your main repository click on the wiki button
 
 ## Adding Pages
 
+![New Page](https://github.com/zevenwolf/mtec/blob/master/commonfiles/wiki/newpage.PNG)
+
