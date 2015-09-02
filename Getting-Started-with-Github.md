@@ -32,5 +32,15 @@ When you click on the notification. You will be taken to another screen. 1. Type
 
 ![Commiting and Pushing changes](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/commit.PNG)
 
+## Adding files through github online
 
+When you open your repository, the name of your repository will be followed by a / and a +. To add a file click on the +. 
+
+![Click on +](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/addfilev1.png)
+
+When you click the + it will take you to the add new file GUI. This is useful to back up your arduino files or any notes you might want to write. Here you will:
+
+1. Name your file 
+2. You can then paste in or write code or a note
+3. Commit and push your code.
 
