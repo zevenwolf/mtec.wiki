@@ -44,3 +44,5 @@ When you click the + it will take you to the add new file GUI. This is useful to
 2. You can then paste in or write code or a note
 3. Commit and push your code.
 
+![add file GUI](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/addfileui.png)
+
