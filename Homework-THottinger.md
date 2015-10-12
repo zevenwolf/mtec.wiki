@@ -1,0 +1,1 @@
+Something we can change in a monopoly game is the idea of dice. If you remove physical dice from the game then we can take a rotary encoder and program it to roll as if it is randomly picking a number. To show a number a specific LED would light up. So 1 green, 2 blue, 3 yellow, 4 orange and etc. This would keep the game basically the same except you would have a digital dice. 
