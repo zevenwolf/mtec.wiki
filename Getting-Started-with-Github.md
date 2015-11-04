@@ -46,3 +46,44 @@ When you click the + it will take you to the add new file GUI. This is useful to
 
 ![add file GUI](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/addfileui.png)
 
+#Using github without GUI
+
+## How to create a local repository
+
+git init
+
+### configure it with your name and email
+
+git config user.name  "your name"
+
+git config user.email "your@email.address"
+
+### create a remote repository
+
+curl -u 'your github user name' https://api.github.com/user/repos -d '{"name":"your repository name"}'
+
+### link the two
+
+git remote add origin url_to_your_repo_on_github
+
+##Upload your code
+
+### check your staged changes
+
+git status
+
+### add all
+
+git add --all
+
+### save them, make sure you remember your comment by using -m!
+
+git commit -m 'my message'
+
+### send to your remote repository
+
+git push origin master
+
+##If you have a repository 
+
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
