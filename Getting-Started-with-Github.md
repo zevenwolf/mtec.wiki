@@ -50,6 +50,8 @@ When you click the + it will take you to the add new file GUI. This is useful to
 
 ## How to create a local repository
 
+mkdir directory or make a new folder. Open terminal in folder then type:
+
 git init
 
 ### configure it with your name and email
