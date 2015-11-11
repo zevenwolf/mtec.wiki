@@ -7,6 +7,8 @@ When you want to print an int you have to type cast it message + str(number)
 
 `dir() – all methods part of a variable`
 
+`To set comments use the #`
+
 Open python by typing python in terminal. Make sure of this class you are using python 3. Though most of these examples will work for python 2
 
 `##Arithmetic `
