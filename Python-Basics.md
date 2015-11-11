@@ -1,148 +1,148 @@
-#Python
+`#Python`
 
-print()
-When you want to print an int you have to type cast it message + str(number)
+`print()`
+`When you want to print an int you have to type cast it message + str(number)`
 
-type() – returns type of variable
+`type() – returns type of variable`
 
-dir() – all methods part of a variable
+`dir() – all methods part of a variable`
 
-Open python by typing python in terminal
+`Open python by typing python in terminal`
 
-##Arithmetic 
->>> 9 + 5
+`##Arithmetic `
+`>>> 9 + 5`
 
-14
+`14`
 
->>> 42 + (3 * 6)
+`>>> 42 + (3 * 6)`
 
-60
+`60`
 
->>> 9 / 4.0
+`>>> 9 / 4.0`
 
-2.25
+`2.25`
 
->>> foo = 9
+`>>> foo = 9`
 
->>> bar = 5
+`>>> bar = 5`
 
->>> baz = 1.1
+`>>> baz = 1.1`
 
->>> foo + bar - baz
+`>>> foo + bar - baz`
 
-12.9
+`12.9`
 
-##Strings
->>> message = "python"
+`##Strings`
+`>>> message = "python"`
 
->>> message
+`>>> message`
 
-'python'
+`'python'`
 
->>> message + " is for lovers"
+`>>> message + " is for lovers"`
 
-'python is for lovers'
+`'python is for lovers'`
 
->>> message = "bungalow"
+`>>> message = "bungalow"`
 
->>> message[3]
+`>>> message[3]`
 
-'g'
->>> message[1:6]
+`'g'`
+`>>> message[1:6]`
 
-'ungal'
+`'ungal'`
 
->>> message[:3]
+`>>> message[:3]`
 
-'bun'
+`'bun'`
 
->>> message[2:]
+`>>> message[2:]`
 
-'ngalow'
+`'ngalow'`
 
->>> message[-2]
+`>>> message[-2]`
 
-'o'
+`'o'`
 
->>> message[:]
+`>>> message[:]`
 
-'bungalow'
+`'bungalow'`
 
-len(message) - can be used to find a length of a string or list
+`len(message) - can be used to find a length of a string or list`
 
->>> 'a' in message
+`>>> 'a' in message`
 
-True
+`True`
 
->>> 'x' in message 
+`>>> 'x' in message `
 
-False
+`False`
 
->>> 'foo' in 'food'
+`>>> 'foo' in 'food'`
 
-True
+`True`
 
->>> 'foo' in 'horatio'
+`>>> 'foo' in 'horatio'`
 
-False
+`False`
 
-##Using Lists
->>> a = [66.25, 333, 333, 1, 1234.5]
+`##Using Lists`
+`>>> a = [66.25, 333, 333, 1, 1234.5]`
 
->>> print a.count(333), a.count(66.25), a.count('x')
+`>>> print a.count(333), a.count(66.25), a.count('x')`
 
-2 1 0
+`2 1 0`
 
->>> a.insert(2, -1)
+`>>> a.insert(2, -1)`
 
->>> a.append(333)
+`>>> a.append(333)`
 
->>> a
+`>>> a`
 
-[66.25, 333, -1, 333, 1, 1234.5, 333]
+`[66.25, 333, -1, 333, 1, 1234.5, 333]`
 
->>> a.index(333)
+`>>> a.index(333)`
 
-1
+`1`
 
->>> a.remove(333)
+`>>> a.remove(333)`
 
->>> a
+`>>> a`
 
-[66.25, -1, 333, 1, 1234.5, 333]
+`[66.25, -1, 333, 1, 1234.5, 333]`
 
->>> a.reverse()
+`>>> a.reverse()`
 
->>> a
+`>>> a`
 
-[333, 1234.5, 1, 333, -1, 66.25]
+`[333, 1234.5, 1, 333, -1, 66.25]`
 
->>> a.sort()
+`>>> a.sort()`
 
->>> a
+`>>> a`
 
-[-1, 1, 66.25, 333, 333, 1234.5]
+`[-1, 1, 66.25, 333, 333, 1234.5]`
 
->>> a.pop()
+`>>> a.pop()`
 
-1234.5
+`1234.5`
 
->>> a
+`>>> a`
 
-[-1, 1, 66.25, 333, 333]
+`[-1, 1, 66.25, 333, 333]`
 
-##Loops
-For I in list:
+`##Loops`
+`For I in list:`
 
-       print(i)
+       `print(i)`
 
-For I in range(10):
+`For I in range(10):`
 
-	Print(i)
-##Randomizing
-import random
-To randomize a list: Random.choice(a)
+	`Print(i)`
+`##Randomizing`
+`import random`
+`To randomize a list: Random.choice(a)`
 
-To randomize a range of numbers: Random.randrange(a,b)
+`To randomize a range of numbers: Random.randrange(a,b)`
 
 
