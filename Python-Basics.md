@@ -1,13 +1,13 @@
-`#Python`
+#Python
 
 `print()`
-`When you want to print an int you have to type cast it message + str(number)`
+When you want to print an int you have to type cast it message + str(number)
 
 `type() – returns type of variable`
 
 `dir() – all methods part of a variable`
 
-`Open python by typing python in terminal`
+Open python by typing python in terminal. Make sure of this class you are using python 3. Though most of these examples will work for python 2
 
 `##Arithmetic `
 `>>> 9 + 5`
@@ -32,7 +32,8 @@
 
 `12.9`
 
-`##Strings`
+##Strings
+
 `>>> message = "python"`
 
 `>>> message`
@@ -68,7 +69,7 @@
 
 `'bungalow'`
 
-`len(message) - can be used to find a length of a string or list`
+`len(message)` - can be used to find a length of a string or list
 
 `>>> 'a' in message`
 
@@ -86,7 +87,8 @@
 
 `False`
 
-`##Using Lists`
+##Using Lists
+
 `>>> a = [66.25, 333, 333, 1, 1234.5]`
 
 `>>> print a.count(333), a.count(66.25), a.count('x')`
@@ -131,16 +133,20 @@
 
 `[-1, 1, 66.25, 333, 333]`
 
-`##Loops`
-`For I in list:`
+##Loops
+
+`for i in list:`
 
        `print(i)`
 
-`For I in range(10):`
+`for i in range(10):`
 
-	`Print(i)`
-`##Randomizing`
+	`print(i)`
+
+##Randomizing
+
 `import random`
+
 `To randomize a list: Random.choice(a)`
 
 `To randomize a range of numbers: Random.randrange(a,b)`
