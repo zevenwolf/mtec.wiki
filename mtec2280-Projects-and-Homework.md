@@ -33,5 +33,5 @@ On a wiki page include:
 In this assignment you will use the serial protocol in python to communicate with the arduino. On the arduino use LEDs and the Buzzer in your kit as outputs to communicate with the user. For this assignment you can create a game or musical tone generator. 
  
 
-* Max/MSP Controller
+###Max/MSP Controller
  
