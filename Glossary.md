@@ -36,6 +36,12 @@ RX(0)/TX(1) pins - hardware serial pins on the arduino. Remember not to connect 
 
 Baud rate - is the rate at which information is transferred in a communication channel. In the serial port context, "9600 baud" means that the serial port is capable of transferring a maximum of 9600 bits per second.
 
+int - stores a 16-bit (2-byte) value. This yields a range of -32,768 to 32,767
 
+float - Datatype for floating-point numbers, a number that has a decimal point. large as 3.4028235E+38 and as low as -3.4028235E+38. They are stored as 32 bits (4 bytes) of information.
+
+boolean - A boolean holds one of two values, true or false. (Each boolean variable occupies one byte of memory.)
+
+array - An array is a collection of variables that are accessed with an index number. 
 
 
