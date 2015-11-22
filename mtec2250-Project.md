@@ -40,7 +40,12 @@ https://learn.adafruit.com/
 
 # 3D print
 
-Design a physical prototype that will be part of your project
+Design a physical prototype that will be part of your project. You will need 2 designs. 
+* Create your ideal form factor model for your project
+ * Design and Print a case, watch, etc
+* Design and print a model that will hold components of your current prototype
+
+
 
 # Eagle
 
