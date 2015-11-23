@@ -28,10 +28,18 @@ On a wiki page include:
 * Serial Code
 * Please include any issues or things you have learned 
 
-###Python (Due Nov. 25)
+###Python Project
 
-In this assignment you will use the serial protocol in python to communicate with the arduino. On the arduino use LEDs and the Buzzer in your kit as outputs to communicate with the user. For this assignment you can create a game or musical tone generator. 
- 
+###Nov 25 - Present your ideas
+###Due Dec 2
+
+In this assignment you will use the serial protocol in python to communicate with the arduino. On the arduino use LEDs and the Buzzer in your kit as outputs to communicate with the user. 
+
+Using the [SerialEventTone](https://github.com/zevenwolf/mtec/blob/master/Code%20Examples/SerialEventTone/SerialEventTone.ino) example create a python program that sends a tone to the arduino. The Goal for this project is to think outside the box. Make a game, Make a reminder application, etc that plays a tone that captures your attention. 
+
+On a wiki page include what is your inputs, outputs, and what your program is intended for.
+
+This file has a list of [Pitches](https://github.com/zevenwolf/mtec/blob/master/Code%20Examples/SerialEventTone/pitches.h)
 
 ###Max/MSP Controller
  
