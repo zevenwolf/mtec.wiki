@@ -47,11 +47,6 @@ Design a physical prototype that will be part of your project. You will need 2 d
 
 
 
-# Eagle
-
-Design a Simple schematic and part label parts
-
-
 
 #Final Project Expectations
 
