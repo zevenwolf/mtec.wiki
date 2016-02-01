@@ -1,4 +1,4 @@
-Getting Started with Github
+#Getting Started with Github
 
 ### Sign up on github.com
 
@@ -34,13 +34,13 @@ When you click on the notification. You will be taken to another screen. 1. Type
 
 ## Adding files through github online
 
-When you open your repository, the name of your repository will be followed by a / and a +. To add a file click on the +. 
+When you open your repository, the name of your repository will be followed by a / and a +. To add a file click on the +.
 
 ![Click on +](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/addfilev1.png)
 
 When you click the + it will take you to the add new file GUI. This is useful to back up your arduino files or any notes you might want to write. Here you will:
 
-1. Name your file 
+1. Name your file
 2. You can then paste in or write code or a note
 3. Commit and push your code.
 
@@ -86,6 +86,10 @@ git commit -m 'my message'
 
 git push origin master
 
-##If you have a repository 
+##If you have a repository
 
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+
+# If you notice that another users credentials are on the computer you are using
+
+[See this help document](https://help.github.com/articles/updating-credentials-from-the-osx-keychain/#updating-your-credentials-via-keychain-access)
