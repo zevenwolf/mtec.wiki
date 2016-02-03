@@ -9,7 +9,7 @@ When you want to print an int you have to type cast it message + str(number)
 
 `To set comments use the #`
 
-Open python by typing python in terminal. Make sure of this class you are using python 3. Though most of these examples will work for python 2
+Open python by typing python in terminal. We will be using python 3 in this class. Though most of these examples will work for python 2
 
 `##Arithmetic `
 `>>> 9 + 5`
@@ -152,5 +152,3 @@ Open python by typing python in terminal. Make sure of this class you are using 
 `To randomize a list: Random.choice(a)`
 
 `To randomize a range of numbers: Random.randrange(a,b)`
-
-

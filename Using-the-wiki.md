@@ -8,14 +8,16 @@ In your main repository click on the wiki button
 
 ![New Page](https://github.com/zevenwolf/mtec/blob/master/commonfiles/wiki/newpage.PNG)
 
+[Creating a page](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
+
 ## Wiki UI
 ![Wiki UI](https://github.com/zevenwolf/mtec/blob/master/commonfiles/wiki/wikiUI.png)
 
-a. Titles 
+a. Titles
 
-b. Add Link 
+b. Add Link
 
-c. Add image 
+c. Add image
 
 d. Bold
 
@@ -31,3 +33,8 @@ i. Horizontal Rule
 
 j. Preview wiki
 
+[Pictures](https://help.github.com/articles/adding-images-to-wikis/)
+
+[Links](https://help.github.com/articles/adding-links-to-wikis/)
+
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
