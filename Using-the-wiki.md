@@ -33,8 +33,10 @@ i. Horizontal Rule
 
 j. Preview wiki
 
-[Pictures](https://help.github.com/articles/adding-images-to-wikis/)
 
-[Links](https://help.github.com/articles/adding-links-to-wikis/)
+
+####[Adding Images](https://help.github.com/articles/adding-images-to-wikis/)
+
+####[Adding Links](https://help.github.com/articles/adding-links-to-wikis/)
 
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
