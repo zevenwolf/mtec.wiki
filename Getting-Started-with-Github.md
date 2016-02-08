@@ -1,5 +1,7 @@
 #Getting Started with Github
 
+[Git Tutorial](https://try.github.io)
+
 ### Sign up on github.com
 
 ### Create your repository
