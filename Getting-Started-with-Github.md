@@ -46,7 +46,23 @@ When you click the + it will take you to the add new file GUI. This is useful to
 
 ![add file GUI](https://github.com/zevenwolf/mtec/blob/master/commonfiles/using%20github/addfileui.png)
 
-#Using github without GUI
+
+#Using github without GUI at School
+
+1. First Clone your repository: git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+2. Edit files
+3. In terminal, cd or change directories into your cloned folder
+4. Stage files by adding the changes: git add .
+5. Commit changes: git commit -m "Add message here"
+6. Push changes: git push origin master
+7. Check github for changes
+
+git should respond that it has uploaded all your files.
+
+
+#Using github without GUI at Home
+
+Note: This example is useful when running git on your own computer.
 
 ## How to create a local repository
 
