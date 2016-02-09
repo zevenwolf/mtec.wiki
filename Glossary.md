@@ -1,12 +1,14 @@
+## Arduino
+
 Atmel - Company that makes microcontroller on the arduino
 
 Arduino - Open-source electronic prototyping platform allowing to create interactive electronic objects.
 
 resistor - Resistors act to reduce current flow, and, at the same time, act to lower voltage levels within circuits.
 
-Common Resistors 
+Common Resistors
 
-10k Resistor - Resistor commonly used for switches and analog sensors 
+10k Resistor - Resistor commonly used for switches and analog sensors
 
 220 ohm - You can use a resistor in this range to run in series with your led
 
@@ -42,6 +44,9 @@ float - Datatype for floating-point numbers, a number that has a decimal point. 
 
 boolean - A boolean holds one of two values, true or false. (Each boolean variable occupies one byte of memory.)
 
-array - An array is a collection of variables that are accessed with an index number. 
+array - An array is a collection of variables that are accessed with an index number.
 
 
+##Python
+
+Variable - Representation of value, such as numbers, words, and boolean. Commonly an alphabetic character or a word. It represents some value represented in computer memory.
