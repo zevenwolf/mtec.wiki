@@ -1,45 +1,54 @@
 All homework and projects should be uploaded to your wiki
 #Homework
 
-###Assignment 1
-Find an object around your house or environment and fill out the IOWorksheet. 
-[IOWorksheet](https://github.com/zevenwolf/mtec/blob/master/commonfiles/ioworksheet.pdf)
+#[HW Upload](https://docs.google.com/forms/d/1kRKPBbXUA2B8FaPS4UWK9Qcr59-vZQHAKUgrOtzfDbQ/viewform?usp=send_form)
 
 
-###Assignment 2
-We have learned about using rotary encoder. Think about games like Monopoly, Guess Who, Parcheesi, Scrabble, etc. How can you add a rotary encoder to modify or change a part of a game? Write a paragraph and included it on your wiki.
+### Week 1 Homework
 
-# Projects
+* Create Class repository
+* Create Class Wiki
+* Create Week 1 Assignment page
+  * Add image to repository and link it to your wiki
+* Choose an 5 objects and list an input, output, and feature [I/O Worksheet](https://github.com/zevenwolf/mtec/blob/master/commonfiles/ioworksheet.pdf)
+  * Please post on your wiki
 
-###Text Adventure (Due Nov. 25) 
 
-Create a text adventure game. Using the state machine example, create a game using at least 3 state changes. 
+  ### Week 2 - Homework
 
-* Text Adventure Versions
- * LCD
- * Serial
+  Make a guessing game
 
-On a wiki page include:
+  ### Week 3 Homework
 
-* Basic Story
-* Circuit Documentation (image)
-* What are your inputs and outputs for both LCD and Serial examples
-* LCD Code
-* Serial Code
-* Please include any issues or things you have learned 
+  Option 1: Finish simple calculator. Add if statements to calculate subtraction, multiplication, division. Use ' \* ' and '/' in for multiplication and division. ie. python calculator.py 1 '*' 1
 
-###Python Project
+  Option 2: Create a simple trivia game. It should have 3 questions
 
-###Nov 25 - Present your ideas
-###Due Dec 2
+  ### Week 4 Homework
 
-In this assignment you will use the serial protocol in python to communicate with the arduino. On the arduino use LEDs and the Buzzer in your kit as outputs to communicate with the user. 
+  Design a game: Create a text adventure or interactive game. Write a story about and illustrating how your game is played. Your game should have 5 stages. You should create a path to finish your game.
 
-Using the [SerialEventTone](https://github.com/zevenwolf/mtec/blob/master/Code%20Examples/SerialEventTone/SerialEventTone.ino) example create a python program that sends a tone to the arduino. The Goal for this project is to think outside the box. Make a game, Make a reminder application, etc that plays a tone that captures your attention. 
 
-On a wiki page include what is your inputs, outputs, and what your program is intended for.
+  ### Week 5 Homework
 
-This file has a list of [Pitches](https://github.com/zevenwolf/mtec/blob/master/Code%20Examples/SerialEventTone/pitches.h)
+  With your partner start designing your game. Think of challenges, puzzles, and obstacles. For homework, use a state machine to navigate through your world.
 
-###Max/MSP Controller
- 
+  ### Week 6 Homework
+
+  Have Arduino kits by next week.
+
+  Finish all outstanding assignments.
+
+  ####Week 7 Homework
+
+  Finish Games
+
+  ####Week 8 Homework
+
+  Upload Story, Code, Current Issues, and Future Expansion/Goals
+
+  ####Week 9 - Homework
+
+  Write a program that uses 3 LEDs. Come up with an idea for what your program can be used for. Example a traffic light. Provide an image or video on your wiki and a link to your code.
+
+  
